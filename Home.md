@@ -11,38 +11,38 @@ As a business owner you certainly think about quick & cycling sales, with loyal,
 The answer is...<be>
 <b>Affiliate Marketing!</b><be>
 
-<br>"Affiliate marketing is an excellent opportunity if you truly believe in the value of the product you're selling. Because many times, you can make money off of something you would probably recommend anyway."- Neil Patel,<be>
+<br>"Affiliate marketing is an excellent opportunity if you truly believe in the value of the product you're selling. Because many times, you can make money off of something you would probably recommend anyway."- Neil Patel,<br>
 
 Yes, it sounds classy.<br>
 Let's start from the beginning with one more question.<br>
 ### What is Affiliate Marketing?<br>
 In simple terms, "It is a way to gain commission or a small amount by advertising (promoting) other brands’ products."<br>
-Nowadays many businesses have huge growth in their revenue through affiliate channels and successful affiliate programs. You can also start with your own small business and can earn a large amount of commission through the best affiliate channels and programs.
-In this process, the affiliate normally finds a product then promotes that product, and earns commission from each and every sale they make. Complete well, this result-driven source can be a significant part of your business by the network you have a tidy income.
+Nowadays many businesses have huge growth in their revenue through affiliate channels and successful affiliate programs. You can also start with your own small business and can earn a large amount of commission through the best affiliate channels and programs.<br>
+In this process, the affiliate normally finds a product then promotes that product, and earns commission from each and every sale they make. Complete well, this result-driven source can be a significant part of your business by the network you have a tidy income.<br>
 This process looks attractive and interesting!<br>
-Right!
-Let's take one step ahead to understand this.
-How does affiliate marketing work?
-In this process, there are two to four parties involved to make it successful.
-It is a work with below key team players:
+Right!<br>
+Let's take one step ahead to understand this.<br>
+How does affiliate marketing work?<br>
+In this process, there are two to four parties involved to make it successful.<br>
+It is a work with below key team players:<br>
 1. [The Merchant](https://acadot.com/advertisers)
 2. [Affiliate](https://acadot.com/publishers) (Publisher, Partner)
 3. Affiliate Network
 4. Customers
-Get started to talk about all in details:
-1. The Merchant (Advertiser, Brand)-
-The merchant means, owner of products or creator of products and it can be our partner, seller, brand, advertiser, or retailer also. It can be a big company too. In short, anyone can be a merchant in this.
-Brands that promote a product or services and contain direct to the customer, retail, subscription services, home-improvement, automotive, financial, legal lawsuit, sweepstakes, survey, E-commerce, education, health, B2B, and many more.
-2. Affiliate (Publisher, Partner)-
+Get started to talk about all in details:<br>
+1. The Merchant (Advertiser, Brand)-<br>
+The merchant means, owner of products or creator of products and it can be our partner, seller, brand, advertiser, or retailer also. It can be a big company too. In short, anyone can be a merchant in this.<br>
+Brands that promote a product or services and contain direct to the customer, retail, subscription services, home-improvement, automotive, financial, legal lawsuit, sweepstakes, survey, E-commerce, education, health, B2B, and many more.<br>
+2. Affiliate (Publisher, Partner)-<br>
 Affiliate means publisher, partner to brand. Affiliates can be a website, active social media poster, niche content sites, product review sites, mobile applications, mass media sites, coupons, gift cards, an app to app marketing platforms, and another brand. The affiliate is delivering the best offers to their audience and building relationships with their brand. It can drive traffic to brands or merchants' sites.
-3. Affiliate Network-
-An affiliate network (the network) connects the merchants to the publishers. The network often offers reporting tools and helpful resources to help you become the best affiliate marketers. A big example of an affiliate network is Amazon.
-In the affiliate program, affiliate networks normally manage all tracking records, reporting, and payment to publishers. Even more, they also provide tracking technology to some affiliate networks and provide full-service management of programs. An affiliate network can assign brand access to a network of affiliates who want to work with them. They also allow these affiliates access to 1 to hundreds of affiliate programs.
-4. Customers-
-So many bloggers and affiliates have not involved the customer in this list, but from my side, I personally add them because the customer or the consumer makes the affiliate system continue flowing.
-The audience of affiliates turn to the power of submitting a lead, for making a purchase, signing up for a newsletter, testing out a service, and becoming a new customer.
-I hope that you getting a little idea about affiliate marketing so that you catch the below information useful and benefits if you are a new start-up or beginners:
-Benefits to beginners or new start-up:
+3. Affiliate Network-<br>
+An affiliate network (the network) connects the merchants to the publishers. The network often offers reporting tools and helpful resources to help you become the best affiliate marketers. A big example of an affiliate network is Amazon.<br>
+In the affiliate program, affiliate networks normally manage all tracking records, reporting, and payment to publishers. Even more, they also provide tracking technology to some affiliate networks and provide full-service management of programs. An affiliate network can assign brand access to a network of affiliates who want to work with them. They also allow these affiliates access to 1 to hundreds of affiliate programs.<br>
+4. Customers-<br>
+So many bloggers and affiliates have not involved the customer in this list, but from my side, I personally add them because the customer or the consumer makes the affiliate system continue flowing.<br>
+The audience of affiliates turn to the power of submitting a lead, for making a purchase, signing up for a newsletter, testing out a service, and becoming a new customer.<br>
+I hope that you getting a little idea about affiliate marketing so that you catch the below information useful and benefits if you are a new start-up or beginners:<br>
+Benefits to beginners or new start-up:<br>
 • Performance Base
 • Expand Audience
 • Boost Your Fame
@@ -50,7 +50,7 @@ Benefits to beginners or new start-up:
 • Increase Traffic and Sales
  
 • Performance Base-
-"You need to be competitive. Do your homework and determine what other similar offers are paying." - Nic De Herrera
+"You need to be competitive. Do your homework and determine what other similar offers are paying." - Nic De Herrera<br>
 It stands on a basis of performance. Affiliates are only paid an amount of profit once the required action or sales are done by them. If you search for quality conversions to earn a large affiliate being more motivated to push more conversion to earn high commission through it.
 • Expand Audience-
 Presently, affiliates might appear for each and every type of product. Whether you are looking to enter into e-commerce, automotive, or for many more niches like sweepstakes, survey there will be constantly significant sites to adjust with. The best part about affiliates is that many of them have a large audience base, so your affiliation with them may be leveraging their wide audiences.
