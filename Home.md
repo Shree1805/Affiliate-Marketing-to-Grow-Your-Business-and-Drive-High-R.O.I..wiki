@@ -44,11 +44,11 @@ The audience of affiliates turn to the power of submitting a lead, for making a 
 
 I hope that you getting a little idea about affiliate marketing so that you catch the below information useful and benefits if you are a new start-up or beginners:<br>
 Benefits to beginners or new start-up:<br>
-•*  Performance Base
-• Expand Audience* 
-• Boost Your Fame
-• Cost-Effective
-• Increase Traffic and Sales
+* Performance Base
+* Expand Audience* 
+* Boost Your Fame
+* Cost-Effective
+* Increase Traffic and Sales
  
 • Performance Base-
 "You need to be competitive. Do your homework and determine what other similar offers are paying." - Nic De Herrera<br>
