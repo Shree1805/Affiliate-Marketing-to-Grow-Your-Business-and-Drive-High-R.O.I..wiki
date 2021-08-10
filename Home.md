@@ -11,7 +11,8 @@ As a business owner you certainly think about quick & cycling sales, with loyal,
 The answer is...<be>
 <b>Affiliate Marketing!</b><be>
 
-<br>"Affiliate marketing is an excellent opportunity if you truly believe in the value of the product you're selling. Because many times, you can make money off of something you would probably recommend anyway."</br> <br>- Neil Patel,<br>
+<br>"Affiliate marketing is an excellent opportunity if you truly believe in the value of the product you're selling. Because many times, you can make money off of something you would probably recommend anyway."- Neil Patel,<be>
+
 Yes, it sounds classy.<br>
 Let's start from the beginning with one more question.<br>
 • What is Affiliate Marketing?<br>
