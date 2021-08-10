@@ -11,7 +11,7 @@ As a business owner you certainly think about quick & cycling sales, with loyal,
 The answer is...<be>
 <b>Affiliate Marketing!</b><be>
 
-> > <br>"Affiliate marketing is an excellent opportunity if you truly believe in the value of the product you're selling. Because many times, you can make money off of something you would probably recommend anyway."- Neil Patel,<br>
+_>  <br>"Affiliate marketing is an excellent opportunity if you truly believe in the value of the product you're selling. Because many times, you can make money off of something you would probably recommend anyway."- Neil Patel,_<br>
 
 Yes, it sounds classy.<br>
 Let's start from the beginning with one more question.<br>
@@ -51,7 +51,7 @@ Benefits to beginners or new start-up:<br>
 * Increase Traffic and Sales
 * Performance Base
 
-"You need to be competitive. Do your homework and determine what other similar offers are paying." - Nic De Herrera<be>
+_> "You need to be competitive. Do your homework and determine what other similar offers are paying." - Nic De Herrera<be>_
 
 It stands on a basis of performance. Affiliates are only paid an amount of profit once the required action or sales are done by them. If you search for quality conversions to earn a large affiliate being more motivated to push more conversion to earn high commission through it.
 * Expand Audience-
