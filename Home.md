@@ -11,7 +11,7 @@ As a business owner you certainly think about quick & cycling sales, with loyal,
 The answer is...<be>
 <b>Affiliate Marketing!</b><be>
 
-<br>"Affiliate marketing is an excellent opportunity if you truly believe in the value of the product you're selling. Because many times, you can make money off of something you would probably recommend anyway."- Neil Patel,<br>
+> > <br>"Affiliate marketing is an excellent opportunity if you truly believe in the value of the product you're selling. Because many times, you can make money off of something you would probably recommend anyway."- Neil Patel,<br>
 
 Yes, it sounds classy.<br>
 Let's start from the beginning with one more question.<br>
@@ -49,30 +49,32 @@ Benefits to beginners or new start-up:<br>
 * Boost Your Fame
 * Cost-Effective
 * Increase Traffic and Sales
- 
-• Performance Base-
-"You need to be competitive. Do your homework and determine what other similar offers are paying." - Nic De Herrera<br>
+* Performance Base
+
+"You need to be competitive. Do your homework and determine what other similar offers are paying." - Nic De Herrera<be>
+
 It stands on a basis of performance. Affiliates are only paid an amount of profit once the required action or sales are done by them. If you search for quality conversions to earn a large affiliate being more motivated to push more conversion to earn high commission through it.
-• Expand Audience-
+* Expand Audience-
 Presently, affiliates might appear for each and every type of product. Whether you are looking to enter into e-commerce, automotive, or for many more niches like sweepstakes, survey there will be constantly significant sites to adjust with. The best part about affiliates is that many of them have a large audience base, so your affiliation with them may be leveraging their wide audiences.
-• Boost your fame-
+* Boost your fame-
 You can boost your brand fame by partnering with formal and decent sites. This decent site makes your brand a winner and helps to gain customers' trust in your brands' products. Many customers have particular sites to reference products to purchases.
-• Cost-Effective-
+* Cost-Effective-
 It's all about the supply part of the sales you made; this is a very cost-effective method to advertise your products with affiliates. When you compare this with another online promotion model, it's a very profitable and cost-effective strategy to reduce risk efforts.
-• Increase Traffic and Sales-
+* Increase Traffic and Sales-
 It is a strong sales channel which executes perfectly to increase your brand traffic and sales.
 A successful business is not reliant on your product sales only, but it's based on your brand and product's promotion to generate traffic and increase sales. The affiliate program will drive high-quality traffic and make it able to grow with the competitive market.
 Key Points-
-• An affiliate marketing is a performance-based marketing platform to drive more relevant traffic for your affiliate product to increase sales and get high R.O.I. You can join this as an advertiser or publisher and start getting passive income. There are several benefits like:
-• Performance Base
-• Expand Audience
-• Boost Your Fame
-• Cost-Effective
-• Increase Traffic and Sales
-I hope you guys understand what affiliate marketing is and how it's run and most important the number of benefits to being an affiliate with a reputed [affiliate marketing agency](https://acadot.com/)
+* An affiliate marketing is a performance-based marketing platform to drive more relevant traffic for your affiliate product to increase sales and get high R.O.I. You can join this as an advertiser or publisher and start getting passive income. There are several benefits like:
+* Performance Base
+* Expand Audience
+* Boost Your Fame
+* Cost-Effective
+* Increase Traffic and Sales
 
-Summary:
+I hope you guys understand what affiliate marketing is and how it's run and most important the number of benefits to being an affiliate with a reputed [affiliate marketing agency](https://acadot.com/)<br>
 
-Affiliate marketing is a performance-based marketing platform to drive more relevance for your affiliate product to increase sales and get high R.O.I. You can work in affiliate marketing as an advertiser or publisher. There are many benefits of affiliate marketing like performance base, expanding the audience, boosting your fame, cost-effectiveness, increasing traffic and sales. 
+**Summary:<br>**
+
+**Affiliate marketing is a performance-based marketing platform to drive more relevance for your affiliate product to increase sales and get high R.O.I. You can work in affiliate marketing as an advertiser or publisher. There are many benefits of affiliate marketing like performance base, expanding the audience, boosting your fame, cost-effectiveness, increasing traffic and sales. **
 
 
