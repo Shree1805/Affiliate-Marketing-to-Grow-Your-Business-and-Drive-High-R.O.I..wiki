@@ -15,7 +15,7 @@ The answer is...<be>
 
 Yes, it sounds classy.<br>
 Let's start from the beginning with one more question.<br>
-• What is Affiliate Marketing?<br>
+### What is Affiliate Marketing?<br>
 In simple terms, "It is a way to gain commission or a small amount by advertising (promoting) other brands’ products."<br>
 Nowadays many businesses have huge growth in their revenue through affiliate channels and successful affiliate programs. You can also start with your own small business and can earn a large amount of commission through the best affiliate channels and programs.
 In this process, the affiliate normally finds a product then promotes that product, and earns commission from each and every sale they make. Complete well, this result-driven source can be a significant part of your business by the network you have a tidy income.
