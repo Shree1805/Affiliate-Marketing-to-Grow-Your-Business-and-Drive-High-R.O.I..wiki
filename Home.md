@@ -40,11 +40,12 @@ An affiliate network (the network) connects the merchants to the publishers. The
 In the affiliate program, affiliate networks normally manage all tracking records, reporting, and payment to publishers. Even more, they also provide tracking technology to some affiliate networks and provide full-service management of programs. An affiliate network can assign brand access to a network of affiliates who want to work with them. They also allow these affiliates access to 1 to hundreds of affiliate programs.<br>
 4. Customers-<br>
 So many bloggers and affiliates have not involved the customer in this list, but from my side, I personally add them because the customer or the consumer makes the affiliate system continue flowing.<br>
-The audience of affiliates turn to the power of submitting a lead, for making a purchase, signing up for a newsletter, testing out a service, and becoming a new customer.<br>
+The audience of affiliates turn to the power of submitting a lead, for making a purchase, signing up for a newsletter, testing out a service, and becoming a new customer.<be>
+
 I hope that you getting a little idea about affiliate marketing so that you catch the below information useful and benefits if you are a new start-up or beginners:<br>
 Benefits to beginners or new start-up:<br>
-• Performance Base
-• Expand Audience
+•*  Performance Base
+• Expand Audience* 
 • Boost Your Fame
 • Cost-Effective
 • Increase Traffic and Sales
