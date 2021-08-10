@@ -1,13 +1,15 @@
 Are you a business owner?<br>
+And<br>
 And
-Do you want to grow your business and drive high R.O.I?
-Yes!
-Amazing! you are at the right place, please continue to read...
-But?
-How to grow my business and drive high R.O.I?
-As a business owner you certainly think about quick & cycling sales, with loyal, repeated users and also new customers.
-The answer is...
-Affiliate Marketing!
+Do you want to grow your business and drive high R.O.I?<br>
+
+Yes!<br>
+Amazing! you are at the right place, please continue to read...<br>
+But?<br>
+How to grow my business and drive high R.O.I?<br>
+As a business owner you certainly think about quick & cycling sales, with loyal, repeated users and also new customers.<br>
+The answer is...<be>
+<b>Affiliate Marketing!</b><br>
 "Affiliate marketing is an excellent opportunity if you truly believe in the value of the product you're selling. Because many times, you can make money off of something you would probably recommend anyway."
 - Neil Patel,
 Yes, it sounds classy.
