@@ -11,15 +11,14 @@ As a business owner you certainly think about quick & cycling sales, with loyal,
 The answer is...<be>
 <b>Affiliate Marketing!</b><be>
 
-<br>"Affiliate marketing is an excellent opportunity if you truly believe in the value of the product you're selling. Because many times, you can make money off of something you would probably recommend anyway."</br>
-<br>- Neil Patel,<br>
-Yes, it sounds classy.
-Let's start from the beginning with one more question.
-• What is Affiliate Marketing?
-In simple terms, "It is a way to gain commission or a small amount by advertising (promoting) other brands’ products."
+<br>"Affiliate marketing is an excellent opportunity if you truly believe in the value of the product you're selling. Because many times, you can make money off of something you would probably recommend anyway."</br> <br>- Neil Patel,<br>
+Yes, it sounds classy.<br>
+Let's start from the beginning with one more question.<br>
+• What is Affiliate Marketing?<br>
+In simple terms, "It is a way to gain commission or a small amount by advertising (promoting) other brands’ products."<br>
 Nowadays many businesses have huge growth in their revenue through affiliate channels and successful affiliate programs. You can also start with your own small business and can earn a large amount of commission through the best affiliate channels and programs.
 In this process, the affiliate normally finds a product then promotes that product, and earns commission from each and every sale they make. Complete well, this result-driven source can be a significant part of your business by the network you have a tidy income.
-This process looks attractive and interesting!
+This process looks attractive and interesting!<br>
 Right!
 Let's take one step ahead to understand this.
 How does affiliate marketing work?
